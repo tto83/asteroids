@@ -47,6 +47,12 @@ def main():
                 log_event("player_hit")
                 print("Game over!")
                 sys.exit()
+            
+            for sht in shots:
+                if sht.collides_with(aster):
+                    log_event("asteroid_shot")
+                    sht.kill()
+                    aster.kill()
 
 
         for grp in drawable:
