@@ -52,7 +52,7 @@ def main():
                 if sht.collides_with(aster):
                     log_event("asteroid_shot")
                     sht.kill()
-                    aster.kill()
+                    aster.split()
 
 
         for grp in drawable:
